@@ -1,5 +1,7 @@
 ```
-Get-Content D:\Batch\log\SENR7_20260812.log -Encoding Default -Tail 40
+Copy-Item "d:\IICS\tmp\SENR7\work\testdata\SENR7_codeConversionErr.txt" "d:\IICS\tmp\SENR7\B24SENR7_20260812200500.txt_temp" -Force
 
-Get-Content D:\Batch\log\SENR7_20260812.log -Encoding Default | Select-String 'E00019|W00010|I00011|戻り値'
+& powershell.exe -ExecutionPolicy Bypass -File "D:\Batch\bin\WORKFLOW_STARTUP.ps1" SENR7 SENR7-IICS.ps1
+
+"EXIT=$LASTEXITCODE"
 ```
