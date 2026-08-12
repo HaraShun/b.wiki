@@ -1,6 +1,9 @@
 ```
 dir d:\IICS\tmp\SENR7\*_temp
 
+
+Remove-Item d:\IICS\tmp\SENR7\*_temp -Force
+
 ---
 
 
