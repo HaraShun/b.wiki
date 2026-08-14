@@ -1,9 +1,11 @@
 ```
-Copy-Item -LiteralPath "D:\InformaticaCloud\SecureAgent\apps\Data_Integration_Server\data\userparameters\param_CMS.prm" -Destination "D:\InformaticaCloud\SecureAgent\apps\Data_Integration_Server\data\userparameters\param_CMS.prm.bak_20260814"
-
-notepad "D:\InformaticaCloud\SecureAgent\apps\Data_Integration_Server\data\userparameters\param_CMS.prm"
-
-
+[99_SPEEE_DEV].[H0_CMS].[tf_FDPR1]
+$$in_param_mandt=340
+$$in_param_ifid=FDPR1
+$$in_param_originallen=580
+$$in_param_pgmid=ZCMSIF
+$$in_param_key1_blart1=BLART1
+$$in_param_key1_blart2=BLART2
 $$in_param_key1_gr_bukrs=GR_BUKRS
 $$in_param_key1_gr_bukrs_del=GR_BUKRS_DEL
 $$in_param_key1_gr_hkont1=GR_HKONT1
@@ -20,5 +22,8 @@ $$in_param_key1_gw_hkont3=GW_HKONT3
 $$in_param_key1_gw_hkont4=GW_HKONT4
 $$in_param_newbs1=40
 $$in_param_newbs2=50
+```
 
+```
+Get-Content -LiteralPath "D:\InformaticaCloud\SecureAgent\apps\Data_Integration_Server\data\userparameters\param_CMS.prm" -Encoding Default | Select-Object -Last 25
 ```
